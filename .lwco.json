@@ -1,0 +1,46 @@
+{
+  "anthropic_model": "claude-sonnet-4-6",
+  "context_sources": [
+    {
+      "enabled": true,
+      "kind": "markdown",
+      "name": "simple_stock_prediction_model_guide",
+      "path": "simple_stock_prediction_model_guide.md"
+    }
+  ],
+  "ignore_names": [
+    ".git",
+    ".hg",
+    ".svn",
+    ".sync",
+    ".venv",
+    "venv",
+    "__pycache__",
+    ".pytest_cache",
+    ".mypy_cache",
+    ".ruff_cache",
+    "node_modules",
+    "dist",
+    "build",
+    "coverage",
+    ".next",
+    ".turbo",
+    ".cache"
+  ],
+  "max_excerpt_chars": 12000,
+  "max_file_bytes": 200000,
+  "root": ".",
+  "secret_globs": [
+    ".env",
+    ".env.*",
+    "*.pem",
+    "*.key",
+    "*.p12",
+    "*.pfx",
+    "id_rsa",
+    "id_ed25519",
+    "*credentials*.json",
+    "*secret*.json"
+  ],
+  "sync_dir": ".sync"
+}

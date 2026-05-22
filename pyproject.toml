@@ -1,0 +1,24 @@
+[build-system]
+requires = ["hatchling>=1.26"]
+build-backend = "hatchling.build"
+
+[project]
+name = "local-workspace-context-optimizer"
+version = "0.1.0"
+description = "Privacy-first local context lifecycle manager for cached Claude API workflows."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Local Workspace Context Optimizer contributors" }]
+keywords = ["anthropic", "claude", "prompt-caching", "context", "agents"]
+dependencies = []
+
+[project.optional-dependencies]
+anthropic = ["anthropic>=0.66.0"]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+lwco = "lwco.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/lwco"]
