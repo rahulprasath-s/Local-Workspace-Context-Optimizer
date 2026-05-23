@@ -1,6 +1,6 @@
 # Local Workspace Context Optimizer
 
-An advanced, privacy-first context lifecycle manager designed specifically to optimize developer workflows when building with the **Anthropic Claude 3.5 Sonnet API**. By combining a local background filesystem watcher with **Anthropic's Prompt Caching** and **Strict Tool Use (Structured Output)**, this engine eliminates redundant token consumption, dramatically lowers API costs, stabilizes rate limits (TPM/RPM), and maintains a highly accurate, dynamic contextual state of your local project environment.
+An advanced, privacy-first context lifecycle manager designed specifically to optimize token usage while using the **Anthropic Claude API**. By combining a local background filesystem watcher with **Anthropic's Prompt Caching** and **Strict Tool Use (Structured Output)**, this engine eliminates redundant token consumption, dramatically lowers API costs, stabilizes rate limits (TPM/RPM), and maintains a highly accurate, dynamic contextual state of your local project environment.
 
 ---
 
@@ -12,7 +12,7 @@ An advanced, privacy-first context lifecycle manager designed specifically to op
 
 ## Project Overview
 
-When building complex agentic workflows, we frequently hit a wall: **Context Inflation vs. API Constraints**.
+When using Claude API, we frequently hit a wall: **Context Inflation vs. API Constraints**.
 To make Claude truly effective at assisting with local development, it needs to see your file schemas, codebase architecture, recent git logs, and terminal states. However, sending hundreds of thousands of tokens over and over with every minor query triggers `429 Too Many Requests` (Rate Limits), maximizes latency, and burns through your wallet.
 
 **Local Persona Sync** solves this by converting context from a static, throwaway payload into a dynamic, locally synced server-cached memory loop.
@@ -29,7 +29,7 @@ To make Claude truly effective at assisting with local development, it needs to 
 ```text
        +---------------------------------------------+
        |             LOCAL ENVIRONMENT               |
-       |  [Obsidian Notes] [Git Repo] [Logs/State]   |
+       |  [Obsidian Notes] [Git Repo] [Markdown file]|
        +---------------------------------------------+
                               │
                               ▼  (Watchdog / Mutation Triggers)
