@@ -15,7 +15,7 @@ An advanced, privacy-first context lifecycle manager designed specifically to op
 When using Claude API, we frequently hit a wall: **Context Inflation vs. API Constraints**.
 To make Claude truly effective at assisting with local development, it needs to see your file schemas, codebase architecture, recent git logs, and terminal states. However, sending hundreds of thousands of tokens over and over with every minor query triggers `429 Too Many Requests` (Rate Limits), maximizes latency, and burns through your wallet.
 
-**Local Persona Sync** solves this by converting context from a static, throwaway payload into a dynamic, locally synced server-cached memory loop.
+**Local Workspace Context Optimizer** solves this by converting context from a static, throwaway payload into a dynamic, locally synced server-cached memory loop.
 
 ### Core Value Pillars
 1. **Prompt Caching Mastery:** Leverages Anthropic's ephemeral prompt caching (`"type": "ephemeral"`) to checkpoint massive files and repository architectures directly on Anthropic's edge servers. This drops subsequent request latencies by up to **80-90%** and slashes token costs.
